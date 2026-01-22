@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: playground
+
+server:
+  servlet:
+    context-path: /api/playground
